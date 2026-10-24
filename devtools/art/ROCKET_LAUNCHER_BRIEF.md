@@ -63,7 +63,7 @@ The explosion is vanilla's own sound.
 
 **Licensing (D-0012):**
 - **Recordings** are freesound.org CC0 originals only. Read each sound's page for the licence, and credit it in `devtools/art/sounds/SOURCES.md`. Mixkit's and Pixabay's licences bar redistribution with source, and Pixabay's gun clips are freesound mirrors.
-- **The seeker tones** may be synthesized. A real seeker's tone is electronic, so D-0012's rule against synthesized gun sounds doesn't cover them. Rusty hears them before release.
+- **The seeker tones** may be synthesized. A real seeker's tone is electronic, so D-0012's rule against synthesized gun sounds doesn't cover them. They are heard before release.
 - **Volume:** every clip must pass the decoded 0.98 peak ceiling (D-0017; see `sound_export.py`).
 
 ## Seeing your work: the launcher booth
@@ -91,11 +91,11 @@ It plays the launcher on a real client through the real keys, checks every step 
 
 How booths run on this machine:
 - Only one Minecraft client at a time.
-- Always through `run_iconified.sh`, which hides the window on Rusty's desktop.
+- Always through `run_iconified.sh`, which hides the window on the desktop.
 - Volume at zero.
-- With Rusty's own client up, set `disableConfigWatcher = true` in `run/booth/config/fml.toml` first.
+- With a player's own client up, set `disableConfigWatcher = true` in `run/booth/config/fml.toml` first.
 
-Rusty's monitor must be on: with it off the client finds no display, and the run hangs until it
+The monitor must be on: with it off the client finds no display, and the run hangs until it
 fails.
 
 ## When it's done
@@ -103,4 +103,4 @@ fails.
 - Run `./gradlew build` (JUnit and GameTests stay green), then the launcher booth.
 - Look at every frame above at three times the size, beside the rifle's frames from the default booth (`runPhotoBooth`).
 - Delete the word PLACEHOLDER from each model's `credit`.
-- Commit on local `main`, as Rusty. Don't push, tag or release.
+- Commit on local `main`, as the owner. Don't push, tag or release.

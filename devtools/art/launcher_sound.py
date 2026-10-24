@@ -1,6 +1,6 @@
 """Launcher recordings and periodic electronic seeker tones (D-0028).
 
-Copyright 2026 Rusty Shackleford and nfx. AGPL-3.0-or-later.
+Copyright 2026 Chunkworks. AGPL-3.0-or-later.
 """
 
 import math

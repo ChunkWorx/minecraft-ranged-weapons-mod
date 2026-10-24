@@ -1,6 +1,6 @@
 /*
  * Ranged Weapons Mod - guns for players, on the Ranged Weapons protocol.
- * Copyright (C) 2026 Rusty Shackleford and nfx
+ * Copyright (C) 2026 Chunkworks
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 package com.chunkworks.rangedweaponsmod.gametest;

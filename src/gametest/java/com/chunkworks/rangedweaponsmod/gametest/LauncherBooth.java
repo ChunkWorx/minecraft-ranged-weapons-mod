@@ -1,6 +1,6 @@
 /*
  * Ranged Weapons Mod - guns for players, on the Ranged Weapons protocol.
- * Copyright (C) 2026 Rusty Shackleford and nfx
+ * Copyright (C) 2026 Chunkworks
  *
  * This program is free software: you can redistribute it and/or modify it
  * under the terms of the GNU Affero General Public License as published by
@@ -179,7 +179,7 @@ public final class LauncherBooth {
                 shoot(mc, "launcher-inventory");
                 mc.setScreen(null);
             }
-            // The biplane (Rusty, 2026-10-02): Immersive Aircraft's, crossing the sky; the camera
+            // The biplane (2026-10-02): Immersive Aircraft's, crossing the sky; the camera
             // swings with it, the use key locks, the attack key launches, and it comes down.
             case 418 -> check("Immersive Aircraft is in the booth (copied in by -PboothLauncher)",
                     () -> ModList.get().isLoaded("immersive_aircraft"));

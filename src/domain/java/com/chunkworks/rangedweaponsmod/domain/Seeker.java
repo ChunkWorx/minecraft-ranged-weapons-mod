@@ -1,6 +1,6 @@
 /*
  * Ranged Weapons Mod - guns for players, on the Ranged Weapons protocol.
- * Copyright (C) 2026 Rusty Shackleford and nfx
+ * Copyright (C) 2026 Chunkworks
  *
  * This program is free software: you can redistribute it and/or modify it
  * under the terms of the GNU Affero General Public License as published by
@@ -20,7 +20,7 @@ package com.chunkworks.rangedweaponsmod.domain;
 /**
  * The rocket launcher's seeker (D-0028): what it is locked onto, and what it is locking onto.
  *
- * <p>Rusty's rules. While the sight is up, a valid target held in the reticle for
+ * <p>The rules. While the sight is up, a valid target held in the reticle for
  * {@link #ACQUIRE_TICKS} becomes the lock; a lapse of up to {@link #GRACE_TICKS} is forgiven,
  * a different target starts over, and lowering the sight drops the acquisition. A lock, once
  * made, needs neither the reticle nor the sight: it holds until it is fired, the launcher is

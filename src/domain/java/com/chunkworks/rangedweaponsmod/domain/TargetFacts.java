@@ -1,6 +1,6 @@
 /*
  * Ranged Weapons Mod - guns for players, on the Ranged Weapons protocol.
- * Copyright (C) 2026 Rusty Shackleford and nfx
+ * Copyright (C) 2026 Chunkworks
  *
  * This program is free software: you can redistribute it and/or modify it
  * under the terms of the GNU Affero General Public License as published by
@@ -20,7 +20,7 @@ package com.chunkworks.rangedweaponsmod.domain;
 /**
  * What the seeker may lock onto (D-0028), as facts about one entity seen by one shooter.
  *
- * <p>Rusty: "any creature or mob or whatever that you could do damage to, not inanimate blocks",
+ * <p>The ask: "any creature or mob or whatever that you could do damage to, not inanimate blocks",
  * and vehicles. A creature is anything alive but a decoration (an armour stand); a vehicle is
  * vanilla's kind (boats, minecarts, Vanilla Wheels' vehicles, ships built on boats) or a modded
  * one named by a tag. A player is a target only when they could be hurt: in survival or

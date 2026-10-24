@@ -58,4 +58,4 @@ of the decoded source at its original speed, resampled to 44.1 kHz mono:
 
 The physical sounds add no synthesized gun report, reverb, or noise. The three loop files have
 no fade-to-silence at their seams. Every exported Vorbis file is decoded and checked against
-D-0017's .98 peak ceiling. Measurements establish headroom; Rusty's listening approval is separate.
+D-0017's .98 peak ceiling. Measurements establish headroom; Listening approval is separate.

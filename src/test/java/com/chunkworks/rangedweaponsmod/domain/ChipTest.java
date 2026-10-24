@@ -1,6 +1,6 @@
 /*
  * Ranged Weapons Mod - guns for players, on the Ranged Weapons protocol.
- * Copyright (C) 2026 Rusty Shackleford and nfx
+ * Copyright (C) 2026 Chunkworks
  *
  * This program is free software: you can redistribute it and/or modify it
  * under the terms of the GNU Affero General Public License as published by
@@ -37,7 +37,7 @@ final class ChipTest {
     void aFreshChipHasEveryChargeAndAGuidedLaunchSpendsOne() {
         Chip fresh = Chip.fresh();
         assertEquals(Chip.CHARGES, fresh.left());
-        assertEquals(8, Chip.CHARGES, "eight guided launches to a chip (Rusty's call: worn per guided shot)");
+        assertEquals(8, Chip.CHARGES, "eight guided launches to a chip (worn per guided shot)");
         assertEquals(Optional.of(new Chip(1, Chip.CHARGES)), fresh.afterGuidedLaunch());
     }
 

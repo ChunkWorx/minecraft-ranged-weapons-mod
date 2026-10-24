@@ -1,6 +1,6 @@
 /*
  * Ranged Weapons Mod - guns for players, on the Ranged Weapons protocol.
- * Copyright (C) 2026 Rusty Shackleford and nfx
+ * Copyright (C) 2026 Chunkworks
  *
  * This program is free software: you can redistribute it and/or modify it
  * under the terms of the GNU Affero General Public License as published by
@@ -995,7 +995,7 @@ public final class GunneryGameTests {
         helper.succeed();
     }
 
-    /** D-0026 (Rusty: bags count in both modes), overturning D-0023's inventory-only magazines mode. */
+    /** D-0026 (bags count in both modes), overturning D-0023's inventory-only magazines mode. */
     @GameTest(template = "arena", timeoutTicks = 60)
     public void everyBagIsAPocketInMagazinesModeToo(GameTestHelper helper) {
         helper.assertValueEqual(FeedModes.of(helper.makeMockPlayer(GameType.SURVIVAL)), FeedMode.MAGAZINES, "a player the server has not heard from is in magazines mode");
