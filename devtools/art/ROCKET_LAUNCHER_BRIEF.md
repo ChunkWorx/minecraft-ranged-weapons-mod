@@ -69,8 +69,8 @@ The explosion is vanilla's own sound.
 ## Seeing your work: the launcher booth
 
 ```
-"/home/rusty/Code/minecraft mods/tools/booth/run_iconified.sh" \
-    "/home/rusty/Code/minecraft mods/minecraft-ranged-weapons-mod" run/booth runPhotoBooth -PboothLauncher
+"/home/rusty/Code/chunkworx/tools/booth/run_iconified.sh" \
+    "/home/rusty/Code/chunkworx/minecraft-ranged-weapons-mod" run/booth runPhotoBooth -PboothLauncher
 ```
 
 It plays the launcher on a real client through the real keys, checks every step in its log
